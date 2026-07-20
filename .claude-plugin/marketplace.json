@@ -1,0 +1,23 @@
+{
+  "name": "plain-english-dev",
+  "owner": {
+    "name": "Laura Richards / Idea Junkies",
+    "url": "https://github.com/laura-ideajunkies"
+  },
+  "description": "Plain English agent coding for product people building software without a developer background.",
+  "plugins": [
+    {
+      "name": "plain-english-dev",
+      "source": "./",
+      "description": "Standing plain English contract, teach mode with a learning log, notebook walkthroughs, session recaps and risk flags for non-developer builders.",
+      "version": "0.1.0",
+      "keywords": [
+        "plain-english",
+        "learning",
+        "non-developer",
+        "teaching",
+        "jupyter"
+      ]
+    }
+  ]
+}
