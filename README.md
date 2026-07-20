@@ -25,7 +25,7 @@ I run a consultancy and build products with Claude Code. I know product, strateg
 Add the repo as a marketplace, then install the plugin:
 
 ```
-/plugin marketplace add laura-ideajunkies/plain-english-dev-claude-plugin
+/plugin marketplace add https://github.com/laura-ideajunkies/plain-english-dev-claude-plugin
 /plugin install plain-english-dev@plain-english-dev
 ```
 
