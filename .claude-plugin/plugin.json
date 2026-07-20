@@ -1,0 +1,19 @@
+{
+  "name": "plain-english-dev",
+  "description": "Plain English agent coding for product people who build software without a developer background. Standing contract, teach mode, learning log, notebook walkthroughs, session recaps and risk flags - layered on top of Claude Code's defaults, never replacing them.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Laura Richards / Idea Junkies",
+    "url": "https://github.com/laura-ideajunkies"
+  },
+  "repository": "https://github.com/laura-ideajunkies/plain-english-dev-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "plain-english",
+    "learning",
+    "non-developer",
+    "teaching",
+    "jupyter",
+    "vibecoding"
+  ]
+}
